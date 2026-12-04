@@ -3,218 +3,97 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fbfaf7">
-    <meta name="description" content="Portfolio de Adrián Torres, estudiante de ASIR con el objetivo de especializarse en ciberseguridad.">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Adrián Torres — Sistemas y ciberseguridad">
-    <meta property="og:description" content="Portfolio, proyectos y carrera profesional de Adrián Torres.">
-    <title>Adrián Torres — Sistemas y ciberseguridad</title>
+    <meta name="theme-color" content="#080c18">
+    <meta name="description" content="Portfolio personal de Adrián Torres.">
+    <title>Inicio · Adrián Torres</title>
     <link rel="icon" href="imagenes/favicon.svg" type="image/svg+xml">
-    <link rel="alternate" type="application/rss+xml" title="Portfolio de Adrián Torres (RSS)" href="sindicación/rss.xml">
-    <link rel="alternate" type="application/atom+xml" title="Portfolio de Adrián Torres (Atom)" href="sindicación/atom.xml">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/v1-4.css">
     <script src="js/main.js" defer></script>
   </head>
-  <body class="portfolio-v14">
+  <body data-page="inicio">
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
-    <header class="v14-topbar" id="inicio">
-      <div class="v14-topbar-inner">
-        <a class="v14-brand" href="#inicio" aria-label="Adrián Torres, inicio"><span class="v14-brand-mark">AT</span><span>ADRIÁN TORRES</span></a>
-        <details class="v14-menu">
-          <summary aria-label="Abrir menú">Menú <span aria-hidden="true">☰</span></summary>
-          <nav class="v14-nav" aria-label="Navegación principal">
-            <a href="#perfil">Quién soy</a>
-            <a href="#proyectos">Proyectos</a>
-            <a href="#trayectoria">Carrera profesional</a>
-            <a href="#formacion">Formación</a>
-            <a href="#certificaciones">Certificaciones</a>
-            <a href="#contacto">Contacto</a>
+    <div class="site-layout">
+      <aside class="sidebar" aria-label="Navegación principal">
+        <a class="brand" href="index.html" data-transition="page" aria-label="Adrián Torres, inicio">
+          <span class="brand-mark" aria-hidden="true">AT</span>
+          <span class="brand-name">ADRIÁN<br>TORRES</span>
+        </a>
+        <nav class="primary-nav" aria-label="Navegación principal">
+          <a href="index.html" data-transition="page" aria-current="page">Inicio</a>
+<a href="perfil.html" data-transition="page">Perfil</a>
+<a href="proyectos.html" data-transition="page">Proyectos</a>
+<a href="formacion.html" data-transition="page">Formación</a>
+<a href="certificaciones.html" data-transition="page">Certificaciones</a>
+<a href="contacto.html" data-transition="page">Contacto</a>
+        </nav>
+        <details class="mobile-nav">
+          <summary>Menú <span aria-hidden="true">☰</span></summary>
+          <nav aria-label="Navegación móvil">
+            <a href="index.html" data-transition="page" aria-current="page">Inicio</a>
+<a href="perfil.html" data-transition="page">Perfil</a>
+<a href="proyectos.html" data-transition="page">Proyectos</a>
+<a href="formacion.html" data-transition="page">Formación</a>
+<a href="certificaciones.html" data-transition="page">Certificaciones</a>
+<a href="contacto.html" data-transition="page">Contacto</a>
           </nav>
         </details>
-        <nav class="v14-nav v14-nav-desktop" aria-label="Navegación principal">
-          <a href="#perfil">Quién soy</a>
-          <a href="#proyectos">Proyectos</a>
-          <a href="#trayectoria">Carrera profesional</a>
-          <a href="#formacion">Formación</a>
-          <a href="#certificaciones">Certificaciones</a>
-          <a href="#contacto">Contacto</a>
-        </nav>
-      </div>
-    </header>
-
-    <div class="v14-layout">
-      <aside class="v14-sidebar" aria-label="Perfil y contacto">
-        <section class="v14-sidebar-profile" id="perfil">
-          <h1>ADRIÁN<br>TORRES</h1>
-          <span class="v14-accent-line" aria-hidden="true"></span>
-          <h2>Estudiante de ASIR</h2>
-          <p>Estudiante del Ciclo Formativo de Grado Superior en Administración de Sistemas Informáticos en Red (ASIR), con el objetivo de especializarme en ciberseguridad.</p>
-        </section>
-        <section class="v14-sidebar-contact" id="contacto" aria-label="Contacto y disponibilidad">
-          <div class="v14-contact-row">
-            <span class="v14-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="3" y="6" width="26" height="20" rx="2"/><path d="m4 8 12 10L28 8"/></svg></span>
-            <div><h2>Contacto</h2><a href="mailto:atorgom3001@gmail.com">atorgom3001@gmail.com</a></div>
-          </div>
-          <div class="v14-contact-row v14-availability">
-            <span class="v14-line-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><rect x="4" y="10" width="24" height="17" rx="2"/><path d="M11 10V6h10v4M4 17h24M14 17v3h4v-3"/></svg></span>
-            <p>Actualmente busco empresa donde realizar mis prácticas</p>
-          </div>
-        </section>
-        <section class="v14-sidebar-video" id="video-ia" aria-labelledby="v14-sidebar-video-title">
-          <p class="v14-sidebar-video-kicker">Vídeo recomendado · Ciberseguridad</p>
-          <h2 id="v14-sidebar-video-title">IA y ciberseguridad: un campo en constante avance</h2>
-          <p>La inteligencia artificial sigue transformando la forma de proteger sistemas y redes.</p>
-          <div class="v14-video-frame">
-            <iframe
-              src="https://www.youtube-nocookie.com/embed/Z67dvIGbYhg"
-              title="Vídeo sobre inteligencia artificial y ciberseguridad"
-              loading="lazy"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowfullscreen></iframe>
-          </div>
-          <a class="v14-video-link" href="https://youtu.be/Z67dvIGbYhg" target="_blank" rel="noopener noreferrer">
-            Abrir en YouTube <span aria-hidden="true">↗</span>
-          </a>
-        </section>
+        <p class="sidebar-note">PORTFOLIO PERSONAL</p>
       </aside>
-
-      <main class="v14-main" id="contenido">
-        <section class="v14-hero" aria-labelledby="hero-title">
-          <p class="v14-kicker">ASIR <span>|</span> SISTEMAS <span>|</span> CIBERSEGURIDAD</p>
-          <h2 id="hero-title">Tecnología, sistemas y<br>ciberseguridad <span>/</span></h2>
-          <p class="v14-hero-copy">Formación técnica, proyectos prácticos y una meta clara: desarrollar mi carrera como especialista en ciberseguridad.</p>
-        </section>
-
-        <section class="v14-projects" id="proyectos" aria-labelledby="projects-title">
-          <div class="v14-section-heading"><h2 id="projects-title">Proyectos</h2><span aria-hidden="true"></span></div>
-          <div class="v14-project-grid">
-            <article class="v14-project-card">
-              <span class="v14-project-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m3 9 13-6 13 6-13 7L3 9Z M3 16l13 7 13-7M3 22l13 7 13-7"/></svg></span>
-              <div><h3>ERP</h3><p>Aplicación ERP para facilitar la gestión de procesos empresariales. En desarrollo; descarga próximamente.</p></div>
-              <span class="v14-arrow" aria-hidden="true">→</span>
-            </article>
-            <article class="v14-project-card">
-              <span class="v14-project-icon v14-code-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m11 7-9 9 9 9M21 7l9 9-9 9M19 4l-6 24"/></svg></span>
-              <div><h3>Desarrollo web</h3><p>Creación de páginas web para presentar ideas, proyectos y servicios de forma clara y accesible.</p></div>
-              <span class="v14-arrow" aria-hidden="true">→</span>
-            </article>
-            <article class="v14-project-card">
-              <span class="v14-project-icon v14-gear-icon" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M13 3h6l1 4 3 2 4-1 3 5-3 3v4l3 3-3 5-4-1-3 2-1 4h-6l-1-4-3-2-4 1-3-5 3-3v-4l-3-3 3-5 4 1 3-2 1-4Z"/><circle cx="16" cy="17" r="4"/></svg></span>
-              <div><h3>Automatizaciones</h3><p>Automatizaciones para simplificar tareas repetitivas y mejorar procesos, con enfoque en empresas.</p></div>
-              <span class="v14-arrow" aria-hidden="true">→</span>
-            </article>
+      <div class="main-column">
+        <main class="page-main" id="contenido">
+          <section class="home-hero" aria-labelledby="home-title">
+  <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span> PORTFOLIO PERSONAL</p>
+  <h1 id="home-title">Adrián Torres</h1>
+  <p class="home-tagline">Sistemas, proyectos y ciberseguridad</p>
+  <p class="home-intro">Una breve presentación personal para completar después.</p>
+  <div class="hero-actions">
+    <a class="button button-primary" href="proyectos.html" data-transition="page">Ver proyectos <span aria-hidden="true">→</span></a>
+    <a class="button button-outline" href="contacto.html" data-transition="page">Contactar <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="hero-decoration" aria-hidden="true"><span>AT</span><i></i><b></b></div>
+</section>
+        </main>
+        <footer class="site-footer">
+          <div class="footer-copy"><span>© Adrián Torres</span><span>Redes sociales</span></div>
+          <div class="social-placeholders" aria-label="Espacios reservados para redes sociales">
+            <span class="social-slot" aria-hidden="true"><span>+</span></span>
+            <span class="social-slot" aria-hidden="true"><span>+</span></span>
+            <span class="social-slot" aria-hidden="true"><span>+</span></span>
           </div>
-        </section>
-
-        <section class="v14-career" id="trayectoria" aria-labelledby="career-title">
-          <div class="v14-section-heading"><h2 id="career-title">Carrera profesional - ASIR</h2><span aria-hidden="true"></span></div>
-          <div class="v14-timeline">
-            <article class="v14-milestone">
-              <span class="v14-node" aria-hidden="true"></span>
-              <h3>Inicio de ASIR</h3>
-              <p>Formación en sistemas y redes.</p>
-            </article>
-            <article class="v14-milestone">
-              <span class="v14-node v14-node-open" aria-hidden="true"></span>
-              <h3>Obtención de certificaciones</h3>
-              <p>Administración, servicios y seguridad.</p>
-            </article>
-            <article class="v14-milestone">
-              <span class="v14-node" aria-hidden="true"></span>
-              <h3>Especialización</h3>
-              <p>Meta: convertirme en especialista en ciberseguridad.</p>
-            </article>
-          </div>
-        </section>
-        <section class="v14-career v14-detail-section" id="formacion" aria-labelledby="education-title">
-          <div class="v14-section-heading"><h2 id="education-title">Formación y conocimientos</h2><span aria-hidden="true"></span></div>
-          <div class="v14-info-grid">
-            <article class="v14-info-card">
-              <p class="v14-info-kicker">Formación · En curso</p>
-              <h3>Administración de Sistemas Informáticos en Red (ASIR)</h3>
-              <p class="v14-info-meta">IES Medina Azahara · Córdoba, España</p>
-              <p>Formación en sistemas y redes, con conocimientos de instalación, configuración y administración en Linux y Windows.</p>
-            </article>
-            <article class="v14-info-card">
-              <p class="v14-info-kicker">Experiencia práctica</p>
-              <h3>Sistemas operativos y redes</h3>
-              <p>Instalación y reparación de equipos, instalación de sistemas operativos y tareas de configuración y administración.</p>
-              <p>Prácticas de redes realizadas con Cisco Packet Tracer.</p>
-            </article>
-            <article class="v14-info-card v14-info-wide">
-              <p class="v14-info-kicker">Conocimientos técnicos</p>
-              <ul class="v14-info-tags">
-                <li>Linux</li><li>Windows</li><li>Redes · Cisco Packet Tracer</li><li>Instalación y reparación</li>
-              </ul>
-              <p class="v14-info-meta">Áreas de interés: ciberseguridad, administración de sistemas, redes y soporte técnico.</p>
-            </article>
-            <article class="v14-info-card">
-              <p class="v14-info-kicker">Idiomas</p>
-              <h3>Español · Principal</h3>
-              <p>Inglés · Nivel medio</p>
-            </article>
-          </div>
-        </section>
-
-        <section class="v14-career v14-detail-section" id="certificaciones" aria-labelledby="certifications-title">
-          <div class="v14-section-heading"><h2 id="certifications-title">Certificaciones</h2><span aria-hidden="true"></span></div>
-          <div class="v14-info-grid">
-            <article class="v14-info-card">
-              <p class="v14-info-kicker">Redes y simulación</p>
-              <h3>Cisco Packet Tracer</h3>
-              <p>Certificaciones relacionadas con redes y simulación de topologías.</p>
-            </article>
-            <article class="v14-info-card">
-              <p class="v14-info-kicker">Programación</p>
-              <h3>Certificaciones</h3>
-              <p>Actualmente no tengo certificaciones en programación.</p>
-            </article>
-          </div>
-        </section>
-      </main>
+          <span class="social-note">Enlaces pendientes</span>
+        </footer>
+      </div>
     </div>
 
-    <footer class="v14-footer">
-      <div class="v14-footer-inner">
-        <a class="v14-footer-brand" href="#inicio"><span class="v14-brand-mark">AT</span><span>ADRIÁN TORRES</span></a>
-        <span class="v14-footer-summary">Sistemas · Desarrollo · Ciberseguridad</span>
-        <span class="v14-footer-copyright">© Adrián Torres</span>
-        <nav aria-label="Navegación y suscripciones de pie de página">
-          <a href="#perfil">Quién soy</a><a href="#proyectos">Proyectos</a><a href="#trayectoria">Carrera profesional</a><a href="#formacion">Formación</a><a href="#certificaciones">Certificaciones</a><a href="#contacto">Contacto</a>
-          <a href="sindicación/rss.xml">RSS</a><a href="sindicación/atom.xml">Atom</a>
-        </nav>
-      </div>
-    </footer>
-    <div class="assistant-widget" data-assistant-widget>
+    <div class="assistant-widget">
       <button class="assistant-launcher" type="button" data-assistant-open aria-expanded="false" aria-controls="assistant-panel">
-        <span class="assistant-launcher-icon" aria-hidden="true">✳</span><span>Consulta mi portfolio</span>
+        <span class="assistant-launcher-icon" aria-hidden="true">?</span><span>Consulta el portfolio</span>
       </button>
       <section class="assistant-panel" id="assistant-panel" data-assistant-panel aria-labelledby="assistant-title" hidden>
         <header class="assistant-header">
-          <div><p class="assistant-overline"><span class="assistant-faq-dot" aria-hidden="true"></span> Respuestas del portfolio</p><h2 id="assistant-title">¿Qué quieres saber de Adrián?</h2></div>
-          <button class="assistant-close" type="button" data-assistant-close aria-label="Cerrar asistente">×</button>
+          <div><p class="assistant-overline">Ayuda del portfolio</p><h2 id="assistant-title">¿Qué quieres consultar?</h2></div>
+          <button class="assistant-close" type="button" data-assistant-close aria-label="Cerrar ayuda">×</button>
         </header>
-        <p class="assistant-scope">Respuestas fijas sobre Adrián y la información publicada en este portfolio.</p>
-        <div class="assistant-suggestions" data-assistant-suggestions aria-label="Preguntas frecuentes">
-          <button type="button" data-assistant-question-es="¿Qué conocimientos tiene Adrián?" data-assistant-question-en="What skills does Adrián have?">¿Qué conocimientos tiene?</button>
-          <button type="button" data-assistant-question-es="¿Qué oportunidades busca Adrián?" data-assistant-question-en="What opportunities is Adrián looking for?">¿Qué oportunidades busca?</button>
-          <button type="button" data-assistant-question-es="¿Qué proyectos aparecen en el portfolio?" data-assistant-question-en="What projects are in the portfolio?">¿Qué proyectos aparecen?</button>
+        <p class="assistant-scope">La información personal y los detalles de proyectos se completarán más adelante.</p>
+        <div class="assistant-suggestions" aria-label="Preguntas frecuentes">
+          <button type="button" data-assistant-question="proyectos">¿Qué hay en Proyectos?</button>
+          <button type="button" data-assistant-question="formacion">¿Qué incluye Formación?</button>
+          <button type="button" data-assistant-question="pendiente">¿Qué falta por completar?</button>
         </div>
         <div class="assistant-messages" data-assistant-messages role="log" aria-live="polite" aria-relevant="additions">
-          <p class="assistant-welcome">Hola. Elige una pregunta o escribe un tema. Las respuestas se basan en la información publicada en este portfolio.</p>
+          <p class="assistant-welcome">Puedes consultar la estructura y los apartados de esta página.</p>
         </div>
         <form class="assistant-form" data-assistant-form>
-          <label class="sr-only" for="assistant-question">Escribe una pregunta sobre Adrián</label>
-          <input id="assistant-question" name="question" type="text" maxlength="500" placeholder="Pregunta por formación, proyectos, conocimientos…" autocomplete="off" required>
-          <button type="submit" aria-label="Enviar pregunta">Enviar <span aria-hidden="true">↑</span></button>
+          <label class="sr-only" for="assistant-question">Escribe una pregunta sobre el portfolio</label>
+          <input id="assistant-question" name="question" type="text" maxlength="240" placeholder="Escribe una pregunta…" autocomplete="off" required>
+          <button type="submit" aria-label="Enviar pregunta">Enviar</button>
         </form>
-        <p class="assistant-privacy">Respuestas predefinidas · Tu pregunta no se envía a ningún servicio externo.</p>
+        <p class="assistant-privacy">Respuestas locales basadas en los apartados del portfolio.</p>
       </section>
     </div>
+
   </body>
 </html>
